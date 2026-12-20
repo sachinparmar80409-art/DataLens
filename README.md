@@ -1,14 +1,29 @@
 # 📊 DataLens — Smart Data Analysis & Visualization Platform
 
-\<p align="center">
-&#x20; \<strong>Turn Raw Data Into Meaningful Insights.\</strong>
-&#x20; \<br/>
-&#x20; Explore datasets, discover patterns, analyze statistics, and visualize what matters — all in one place.
-\</p>
+<p align="center">
+  <strong>Turn Raw Data Into Meaningful Insights.</strong>
+  <br>
+  Explore datasets, discover patterns, analyze statistics, and visualize what matters — all in one place.
+</p>
 
-\<p align="center">   \<a href="[https://datalens-e6dkn4trgkwvuby8zrgb4e.streamlit.app/](https://datalens-e6dkn4trgkwvuby8zrgb4e.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Visit_DataLens-00C7B7?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Visit_DataLens-00C7B7?style=for-the-badge)" />   \</a>   \<a href="[https://github.com/sachinparmar80409-art/DataLens](https://github.com/sachinparmar80409-art/DataLens)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+<p align="center">
+  <a href="https://datalens-e6dkn4trgkwvuby8zrgb4e.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_DataLens-00C7B7?style=for-the-badge" alt="Live Demo">
+  </a>
+  <a href="https://github.com/sachinparmar80409-art/DataLens">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=flat\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Streamlit-Framework-FF4B4B?style=flat&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Framework-FF4B4B?style=flat\&logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=flat&logo=pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=flat\&logo=pandas)" />   \<img src="[https://img.shields.io/badge/NumPy-Computing-013243?style=flat&logo=numpy](https://img.shields.io/badge/NumPy-Computing-013243?style=flat\&logo=numpy)" />   \<img src="[https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat](https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat)" />   \<img src="[https://img.shields.io/badge/Version-2.1.0-blue?style=flat](https://img.shields.io/badge/Version-2.1.0-blue?style=flat)" />   \<img src="[https://img.shields.io/badge/Deployment-Streamlit_Cloud-success?style=flat](https://img.shields.io/badge/Deployment-Streamlit_Cloud-success?style=flat)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Streamlit-Framework-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=flat&logo=pandas" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-Computing-013243?style=flat&logo=numpy" alt="NumPy">
+  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/Version-2.1.0-blue?style=flat" alt="Version">
+  <img src="https://img.shields.io/badge/Deployment-Streamlit_Cloud-success?style=flat" alt="Deployment">
+</p>
 
 ---
 
@@ -26,15 +41,15 @@ From dataset profiling and automated observations to interactive filtering and s
 
 ## ✨ Key Features
 
-### 1. 📂 Dataset Upload & Validation
+### 📂 1. Dataset Upload & Validation
 
 - Upload CSV and Excel (`.xlsx`) datasets.
 - Automatic dataset loading and validation.
 - Detect missing values and duplicate rows.
 - Identify duplicate column names.
-- Supports a clean-data workflow.
+- Validate datasets before analysis.
 
-### 2. 📊 Dataset Overview
+### 📊 2. Dataset Overview
 
 - Total rows, columns, and cells.
 - Numerical and categorical column counts.
@@ -44,7 +59,7 @@ From dataset profiling and automated observations to interactive filtering and s
 - Statistical summary of numerical columns.
 - Original dataset preview.
 
-### 3. 💡 Automated Insights
+### 💡 3. Automated Insights
 
 - Automatically generated dataset observations.
 - Numerical range and average analysis.
@@ -53,7 +68,7 @@ From dataset profiling and automated observations to interactive filtering and s
 - Numerical correlation analysis.
 - Strongest numerical relationships.
 
-### 4. 🔎 Interactive Data Explorer
+### 🔎 4. Interactive Data Explorer
 
 - Search across all columns or selected columns.
 - Categorical filtering.
@@ -62,7 +77,7 @@ From dataset profiling and automated observations to interactive filtering and s
 - View matching records dynamically.
 - Explore filtered data without modifying the original dataset.
 
-### 5. 📋 Column Profile
+### 📋 5. Column Profile
 
 - Individual column analysis.
 - Data type identification.
@@ -73,24 +88,26 @@ From dataset profiling and automated observations to interactive filtering and s
 - Frequency distribution for categorical columns.
 - Sample unique values.
 
-### 6. 📈 Visualization Studio
+### 📈 6. Visualization Studio
 
 Create visual representations of your data using different chart types:
 
-| Visualization       | Purpose                                           |
-| ------------------- | ------------------------------------------------- |
-| Histogram           | Understand numerical distributions                |
-| Box Plot            | Explore data spread and potential outliers        |
-| Bar Chart           | Compare categorical frequencies                   |
-| Scatter Plot        | Examine relationships between numerical variables |
-| Line Chart          | Observe numerical patterns                        |
-| Correlation Heatmap | Visualize numerical correlations                  |
+| Visualization | Purpose |
+|---|---|
+| Histogram | Understand numerical distributions |
+| Box Plot | Explore data spread and potential outliers |
+| Bar Chart | Compare categorical frequencies |
+| Scatter Plot | Examine relationships between numerical variables |
+| Line Chart | Observe numerical patterns |
+| Correlation Heatmap | Visualize numerical correlations |
+
+Additional capabilities:
 
 - Interactive chart selection.
 - Customizable visualization settings.
 - High-resolution PNG chart downloads.
 
-### 7. ⬇️ Export Workspace
+### ⬇️ 7. Export Workspace
 
 - Dedicated export section.
 - Export matching records from the data exploration workflow.
@@ -118,16 +135,16 @@ flowchart TD
 
 ## 🛠️ Technology Stack
 
-| Technology                | Role                                  |
-| ------------------------- | ------------------------------------- |
-| Python                    | Core programming language             |
-| Streamlit                 | Interactive web application framework |
-| Pandas                    | Data manipulation and analysis        |
-| NumPy                     | Numerical computing                   |
-| Matplotlib                | Data visualization                    |
-| OpenPyXL                  | Excel file support                    |
-| Git & GitHub              | Version control and project hosting   |
-| Streamlit Community Cloud | Application deployment                |
+| Technology | Role |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Interactive web application framework |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical computing |
+| Matplotlib | Data visualization |
+| OpenPyXL | Excel file support |
+| Git & GitHub | Version control and project hosting |
+| Streamlit Community Cloud | Application deployment |
 
 ## 📁 Project Structure
 
@@ -156,7 +173,7 @@ git clone https://github.com/sachinparmar80409-art/DataLens.git
 cd DataLens
 ```
 
-### 3. Create a Virtual Environment (Recommended)
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
@@ -186,25 +203,31 @@ The application will open in your default browser.
 
 ## 📋 Dataset Requirements
 
-Current DataLens version supports:
+DataLens currently supports:
 
 - CSV (`.csv`)
 - Excel (`.xlsx`)
 
-**Current validation requirements:**
+**Dataset validation checks:**
 
 - Dataset must not be empty.
 - Missing values are flagged.
 - Duplicate rows are flagged.
 - Duplicate column names are flagged.
 
-Datasets containing these validation issues are not accepted in the current release. DataLens currently focuses on exploring clean datasets rather than automatically cleaning them.
+Datasets containing these validation issues are not accepted in the current release. DataLens focuses on exploring clean datasets rather than automatically cleaning them.
 
 ## 🌐 Live Application
 
+<p align="center">
+  <a href="https://datalens-e6dkn4trgkwvuby8zrgb4e.streamlit.app/">
+    <img src="https://img.shields.io/badge/OPEN_DATAlens-LAUNCH_LIVE_APPLICATION-00C7B7?style=for-the-badge" alt="Launch DataLens">
+  </a>
+</p>
+
 Try DataLens directly in your browser:
 
-[**Launch DataLens — Live Demo**](https://datalens-e6dkn4trgkwvuby8zrgb4e.streamlit.app/)
+**[Launch DataLens — Live Demo](https://datalens-e6dkn4trgkwvuby8zrgb4e.streamlit.app/)**
 
 No local installation is required to explore the deployed application.
 
@@ -245,4 +268,10 @@ B.Tech — Artificial Intelligence & Machine Learning
 
 ---
 
-\<p align="center">   \<strong>Turning Data Into Clarity. 📊\</strong>   \<br/>   Built with Python, curiosity, and a passion for data.   \<br/>\<br/>   ⭐ If you find DataLens interesting, consider starring the repository! \</p>
+<p align="center">
+  <strong>Turning Data Into Clarity. 📊</strong>
+  <br>
+  Built with Python, curiosity, and a passion for data.
+  <br><br>
+  ⭐ If you find DataLens interesting, consider starring the repository!
+</p>
